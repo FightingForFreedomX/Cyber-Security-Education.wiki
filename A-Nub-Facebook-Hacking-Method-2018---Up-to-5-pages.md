@@ -1,8 +1,8 @@
 ***Getting Started***
 
-1. Go to  http://z-shadow.co/
+1. Go to  http://z-shadow.info/
 2. Create a new account
-3. Login into your dashboard in http://z-shadow.co/
+3. Login into your dashboard in http://z-shadow.info/
 4. Choose your weapon, Facebook, Gmail Yahoo etc [Dashboard Image](https://imgur.com/a/Wufaocc)
 5. For Example: [Gmail](https://imgur.com/gw6JekX)
 6. Now Copy the Code: [Link Code](https://imgur.com/oBq14ga)
